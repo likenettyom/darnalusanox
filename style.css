@@ -396,3 +396,45 @@ footer { margin-top:32px; }
 .login-form-area{padding:clamp(28px,5vw,58px);display:flex;flex-direction:column;justify-content:center}.login-form-heading h2{font-size:28px;margin:4px 0 8px}.login-form-heading p{margin-top:0}.login-form-area .portal-status{display:none}.login-form-area #portal-auth{display:block!important}.login-form-area .portal-auth-form{display:grid;gap:17px;margin-top:26px}.login-form-area label{display:grid;gap:8px;font-weight:650}.login-form-area input{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--canvas);color:var(--ink);font:inherit}.login-form-area input:focus{outline:3px solid color-mix(in srgb,var(--focus) 22%,transparent);border-color:var(--focus)}.login-form-area .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.login-form-area button{min-height:46px;border-radius:12px}.login-form-area #portal-reset{border:0;background:transparent;color:var(--accent);padding:8px;min-height:36px}.login-form-area #portal-message{min-height:24px;font-size:13px}.portal-access.is-authenticated{display:none}
 #student-dashboard[hidden]{display:none!important}
 @media(max-width:720px){.login-screen{grid-template-columns:1fr;margin:18px 0 28px;border-radius:20px}.login-intro{padding:28px}.login-brand{margin-bottom:24px}.login-features{margin-top:22px}.login-form-area{padding:28px}}
+
+/* Responsive refinements: desktop, tablet and mobile */
+.login-screen { width:min(980px, calc(100% - 32px)); align-items:stretch; }
+.login-intro, .login-form-area { min-width:0; }
+.login-form-area { min-height:510px; }
+.login-form-area #portal-auth { width:100%; }
+.login-form-area .portal-auth-form { grid-template-columns:minmax(0,1fr); }
+.login-form-area .portal-auth-form label { min-width:0; }
+.login-form-area input { box-sizing:border-box; }
+#portal-user, #portal-admin { min-width:0; }
+@media (max-width: 900px) {
+  .login-screen { width:min(760px, calc(100% - 28px)); }
+  .login-intro { padding:clamp(24px,4vw,38px); }
+  .login-form-area { padding:clamp(24px,4vw,38px); }
+}
+@media (max-width: 720px) {
+  .login-screen { display:grid; grid-template-columns:minmax(0,1fr); width:calc(100% - 24px); min-height:0; margin:14px auto 26px; }
+  .login-intro { padding:24px 22px; }
+  .login-brand { margin-bottom:20px; }
+  .login-intro h1 { font-size:clamp(28px,8vw,38px); }
+  .login-features { gap:9px; margin-top:18px; }
+  .login-form-area { min-height:0; padding:24px 22px 28px; }
+  .login-form-area .actions { grid-template-columns:1fr 1fr; }
+  .portal-user-row { display:flex; flex-wrap:wrap; gap:10px; }
+  .portal-user-row > div { flex:1 1 100%; }
+}
+@media (max-width: 420px) {
+  header { gap:8px; flex-wrap:wrap; }
+  header .controls { width:100%; justify-content:flex-end; }
+  .login-screen { width:calc(100% - 16px); border-radius:16px; }
+  .login-intro, .login-form-area { padding:20px 16px; }
+  .login-brand img { width:46px; height:38px; }
+  .login-form-area .actions { grid-template-columns:1fr; }
+  .login-form-area button { width:100%; }
+  .login-form-area #portal-reset { width:100%; }
+  .portal-user-row button { flex:1 1 100%; }
+}
+@media (max-width: 340px) {
+  .login-intro { padding:18px 14px; }
+  .login-form-area { padding:18px 14px; }
+  .login-features { font-size:12px; }
+}

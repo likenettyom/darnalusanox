@@ -64,18 +64,18 @@
     <p class="muted login-subtitle">Մուտք գործիր քո ուսանողական վահանակ՝ գնահատականները, ՄՈԳ-ը և ուսումնական պլանը կառավարելու համար։</p>
     <div class="login-features"><span>✓ Գնահատականների կառավարում</span><span>✓ ՄՈԳ և առաջադիմություն</span><span>✓ Անձնական տվյալների պահպանում</span></div>
   </div>
-  <div class="login-form-area"><div class="login-form-heading"><p class="portal-kicker">UFAR ACCOUNT</p><h2>Մուտք գործել</h2><p class="muted">Շարունակելու համար մուտքագրիր տվյալներդ։</p></div>
+  <div class="login-form-area">
+    <div class="login-form-heading"><p class="portal-kicker">UFAR ACCOUNT</p><h2>Մուտք գործել</h2><p class="muted">Շարունակելու համար մուտքագրիր տվյալներդ։</p></div>
     <span id="portal-status" class="portal-status">Մուտք չի գործած</span>
-  </div>
-  <div id="portal-auth">
-    <form id="portal-auth-form" class="portal-auth-form">
-      <label>Էլ․ փոստ <input id="portal-email" type="email" autocomplete="username" required placeholder="name@example.com"></label>
-      <label>Գաղտնաբառ <input id="portal-password" type="password" autocomplete="current-password" minlength="8" required placeholder="Առնվազն 8 նիշ"></label>
-      <div class="actions"><button type="submit" id="portal-login">Մուտք գործել</button><button type="button" class="secondary" id="portal-register">Գրանցվել</button></div>
-      <button type="button" class="secondary" id="portal-reset">Մոռացել եմ գաղտնաբառը</button>
-    </form>
-    <p id="portal-message" class="muted" role="status" aria-live="polite"></p>
-  </div>
+    <div id="portal-auth">
+      <form id="portal-auth-form" class="portal-auth-form">
+        <label>Էլ․ փոստ <input id="portal-email" type="email" autocomplete="username" required placeholder="name@example.com"></label>
+        <label>Գաղտնաբառ <input id="portal-password" type="password" autocomplete="current-password" minlength="8" required placeholder="Առնվազն 8 նիշ"></label>
+        <div class="actions"><button type="submit" id="portal-login">Մուտք գործել</button><button type="button" class="secondary" id="portal-register">Գրանցվել</button></div>
+        <button type="button" class="secondary" id="portal-reset">Մոռացել եմ գաղտնաբառը</button>
+      </form>
+      <p id="portal-message" class="muted" role="status" aria-live="polite"></p>
+    </div>
   </div>
   <div id="portal-user" hidden>
     <div class="portal-user-row"><div><strong id="portal-user-email"></strong><p id="portal-user-role" class="muted"></p></div><button type="button" class="secondary" id="portal-sync">Համաժամեցնել հիմա</button><button type="button" class="secondary" id="portal-logout">Ելք</button></div>
