@@ -1,8 +1,8 @@
 const root = new URL(self.registration.scope);
 const index = new URL('index.html', root);
 const prefix = 'ufar-mobile:' + root.href + ':';
-const cacheName = prefix + '7ba34577f2c4938d';
-const assets = ['index.html', 'app.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'UFAR_Android.apk', 'style.css', 'assets/ufar-logo.png', 'js/translations.js', 'js/curriculum.js', 'js/shared.js', 'js/simple-average.js', 'js/weighted-average.js', 'js/exam-planner.js', 'js/pass-status.js', 'js/assessment-list.js', 'js/assessment-picker.js', 'js/grade-chart.js', 'js/credit-gpa.js', 'js/year-one-gpa.js', 'js/course-planner.js', 'js/numeric-input.js', 'js/app.js', 'js/offline.js']
+const cacheName = prefix + 'ai-assistant-20261203';
+const assets = ['index.html', 'app.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'UFAR_Android.apk', 'style.css', 'assets/ufar-logo.png', 'js/translations.js', 'js/curriculum.js', 'js/shared.js', 'js/simple-average.js', 'js/weighted-average.js', 'js/exam-planner.js', 'js/pass-status.js', 'js/assessment-list.js', 'js/assessment-picker.js', 'js/grade-chart.js', 'js/credit-gpa.js', 'js/year-one-gpa.js', 'js/course-planner.js', 'js/numeric-input.js', 'js/student-tools.js', 'js/ai-assistant.js', 'js/app.js', 'js/offline.js']
   .map(path => new URL(path, root).href);
 
 self.addEventListener('install', event => {
