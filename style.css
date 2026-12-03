@@ -257,3 +257,23 @@ body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-i
 /* AI Student Assistant */
 .ai-assistant{margin-top:18px}.ai-heading{align-items:flex-start}.ai-heading h2{margin-bottom:5px}.ai-heading p{margin:0}.ai-pill{font-size:.68rem;letter-spacing:.09em;font-weight:800;color:var(--red);border:1px solid var(--line);border-radius:999px;padding:6px 10px;white-space:nowrap}.ai-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.ai-stat{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:3px}.ai-stat strong{font-size:1.45rem;font-variant-numeric:tabular-nums}.ai-stat small{color:var(--muted)}.ai-prompts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.ai-prompts button{font-size:.88rem}.ai-chat{display:grid;gap:9px;max-height:310px;overflow:auto;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}.ai-message{max-width:min(90%,680px);padding:11px 13px;border-radius:13px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}.ai-message.assistant{justify-self:start;background:var(--panel, #fff);border:1px solid var(--line)}.ai-message.user{justify-self:end;background:var(--blue,#173d70);color:#fff}.ai-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;margin-top:10px}.ai-form input{min-width:0}.ai-disclaimer{font-size:.78rem;margin-bottom:0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:520px){.ai-summary{gap:6px}.ai-stat{padding:9px}.ai-stat small{font-size:.72rem}.ai-form{grid-template-columns:1fr}.ai-form button{width:100%}.ai-pill{font-size:.58rem}}
+
+
+/* UFAR Student Portal */
+.portal-access { margin: 1.25rem auto 1.5rem; border: 1px solid var(--line, #d8e0eb); }
+.portal-top, .portal-user-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+.portal-kicker { color:#57749c; font-size:.72rem; font-weight:800; letter-spacing:.12em; margin:0 0 .35rem; }
+.portal-top h2 { margin:.1rem 0 .35rem; }
+.portal-status { border-radius:999px; padding:.35rem .7rem; background:#edf2f8; color:#29456d; font-size:.8rem; font-weight:700; }
+.portal-auth-form { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:.85rem; align-items:end; margin-top:1rem; }
+.portal-auth-form label { display:grid; gap:.35rem; }
+.portal-auth-form input { width:100%; }
+.portal-auth-form .actions { display:flex; gap:.5rem; flex-wrap:wrap; }
+.portal-user-row { justify-content:flex-start; margin-top:1rem; }
+.portal-user-row > div { margin-right:auto; }
+.portal-user-row p { margin:.25rem 0; }
+.portal-admin { margin-top:1.25rem; padding-top:1rem; border-top:1px solid var(--line,#d8e0eb); }
+.portal-users { overflow-x:auto; margin-top:.75rem; }
+.portal-user-table { width:100%; border-collapse:collapse; font-size:.9rem; }
+.portal-user-table th,.portal-user-table td { text-align:left; padding:.65rem; border-bottom:1px solid var(--line,#d8e0eb); }
+.portal-error { color:#b42318; }

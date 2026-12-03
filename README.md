@@ -48,3 +48,8 @@ See [TESTING.md](TESTING.md) and [AI_USAGE.md](AI_USAGE.md). Independent student
 The AI Student Assistant is an offline, rule-based study adviser. It reads only the grades, course results, assessment plans, and tasks saved in this browser. It can flag entered course plans that appear to need a high remaining grade, identify the lowest entered subject average, summarize pending/overdue tasks, and suggest a simple weekly study focus. It supports the app's four interface languages.
 
 **Privacy and limitations:** no grades or personal data are sent to a server. This feature does not call an external generative-AI model and does not replace official UFAR regulations or instructor advice. Its recommendations are estimates based only on the data entered by the student.
+
+
+## Student Portal (Supabase)
+
+See [SETUP_HY.md](SETUP_HY.md) for account setup, cloud storage, RLS, and admin promotion. Configure `js/portal-config.js` before publishing.

@@ -7,6 +7,7 @@
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="UFAR ՄՈԳ">
 <link rel="stylesheet" href="./style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script defer src="./js/translations.js">
 </script>
   <script defer src="./js/curriculum.js">
@@ -39,6 +40,8 @@
   <script defer src="./js/ai-assistant.js"></script>
   <script defer src="./js/app.js">
 </script>
+  <script defer src="./js/portal-config.js"></script>
+  <script defer src="./js/portal.js"></script>
   <script defer src="./js/offline.js">
 </script>
 </head>
@@ -54,6 +57,32 @@
 <div id="install-help" hidden role="status">
 </div>
 <main>
+<section id="portal-access" class="panel portal-access" aria-labelledby="portal-title">
+  <div class="portal-top">
+    <div><p class="portal-kicker">UFAR · STUDENT PORTAL</p><h2 id="portal-title">Անձնական հաշիվ</h2>
+      <p class="muted">Մուտք գործիր՝ տվյալներդ ամպում պահելու և տարբեր սարքերից օգտագործելու համար։</p></div>
+    <span id="portal-status" class="portal-status">Միացված չէ</span>
+  </div>
+  <div id="portal-auth">
+    <form id="portal-auth-form" class="portal-auth-form">
+      <label>Էլ․ փոստ <input id="portal-email" type="email" autocomplete="username" required placeholder="name@example.com"></label>
+      <label>Գաղտնաբառ <input id="portal-password" type="password" autocomplete="current-password" minlength="8" required placeholder="Առնվազն 8 նիշ"></label>
+      <div class="actions"><button type="submit" id="portal-login">Մուտք գործել</button><button type="button" class="secondary" id="portal-register">Գրանցվել</button></div>
+      <button type="button" class="secondary" id="portal-reset">Մոռացել եմ գաղտնաբառը</button>
+    </form>
+    <p id="portal-message" class="muted" role="status" aria-live="polite"></p>
+  </div>
+  <div id="portal-user" hidden>
+    <div class="portal-user-row"><div><strong id="portal-user-email"></strong><p id="portal-user-role" class="muted"></p></div><button type="button" class="secondary" id="portal-sync">Համաժամեցնել հիմա</button><button type="button" class="secondary" id="portal-logout">Ելք</button></div>
+    <p id="portal-sync-message" class="muted" role="status"></p>
+  </div>
+  <section id="portal-admin" class="portal-admin" hidden>
+    <h3>Ադմինիստրատորի վահանակ</h3>
+    <p class="muted">Գրանցված հաշիվների ցանկ։ Դերերի փոփոխությունը կատարիր Supabase SQL Editor-ից՝ ըստ ուղեցույցի։</p>
+    <button type="button" class="secondary" id="portal-refresh-users">Թարմացնել ցանկը</button>
+    <div id="portal-users" class="portal-users"></div>
+  </section>
+</section>
 <section id="course-planner" class="panel course-planner" aria-labelledby="planner-title">
   <div class="planner-heading">
     <h1 id="planner-title" data-t="60"></h1>
