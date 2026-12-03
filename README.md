@@ -18,13 +18,13 @@ Proposed split for the team to confirm. Update this table with the real owners a
 
 | Team member | Proposed feature | Main files | Reviewed PR |
 | --- | --- | --- | --- |
-| Albert | Assessment entry and simple average | `js/assessment-list.js`, `js/assessment-picker.js`, `js/simple-average.js` | Pending |
-| Vahan | Weighted average and credit-weighted GPA | `js/weighted-average.js`, `js/credit-gpa.js` | Pending |
-| Aren | Final exam target and assessment weights | `js/exam-planner.js`, `js/course-planner.js` | Pending |
-| Sargis | Pass status and Year 1 blocks | `js/pass-status.js`, `js/year-one-gpa.js` | Pending |
-| Artem | Grade chart and CSV export | `js/grade-chart.js` | Pending |
+| Albert | Assessment entry and simple average | `assessment-list.js`, `assessment-picker.js`, `simple-average.js` | Pending |
+| Vahan | Weighted average and credit-weighted GPA | `weighted-average.js`, `credit-gpa.js` | Pending |
+| Aren | Final exam target and assessment weights | `exam-planner.js`, `course-planner.js` | Pending |
+| Sargis | Pass status and Year 1 blocks | `pass-status.js`, `year-one-gpa.js` | Pending |
+| Artem | Grade chart and CSV export | `grade-chart.js` | Pending |
 
-`index.html` loads the feature scripts in order. Shared functions are in `js/shared.js`, course data in `js/curriculum.js`, and interface translations in `js/translations.js`. `js/app.js` connects the features.
+`index.html` loads the feature scripts in order. Shared functions are in `shared.js`, course data in `curriculum.js`, and interface translations in `translations.js`. `app.js` connects the features.
 
 ## Submission status
 
@@ -52,4 +52,4 @@ The AI Student Assistant is an offline, rule-based study adviser. It reads only 
 
 ## Student Portal (Supabase)
 
-See [SETUP_HY.md](SETUP_HY.md) for account setup, cloud storage, RLS, and admin promotion. Configure `js/portal-config.js` before publishing.
+See [SETUP_HY.md](SETUP_HY.md) for account setup, cloud storage, RLS, and admin promotion. Configure `portal-config.js` before publishing.

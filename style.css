@@ -385,3 +385,14 @@ footer { margin-top:32px; }
   .controls { margin-left:auto; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .panel,button,input,select { transition:none!important; } }
+
+/* Login-first student portal */
+.login-screen{max-width:980px;margin:clamp(28px,7vh,76px) auto 42px;padding:0;display:grid;grid-template-columns:1.02fr .98fr;overflow:hidden;border:1px solid var(--line);border-radius:26px;background:var(--panel);box-shadow:0 24px 70px #10284e18;min-height:510px}
+.login-intro{padding:clamp(28px,5vw,58px);background:linear-gradient(145deg,#10284e,#164fc0);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.login-brand{display:flex;align-items:center;gap:12px;margin-bottom:48px;font-size:12px;font-weight:800;letter-spacing:.16em;color:#dce8ff}
+.login-brand img{width:54px;height:42px;object-fit:contain;background:#fff;border-radius:9px;padding:4px}
+.login-intro .portal-kicker{color:#b9d0ff}.login-intro h1{font-size:clamp(30px,4vw,44px);line-height:1.12;margin:8px 0 14px;color:#fff}.login-subtitle{color:#dce8ff;line-height:1.7;max-width:390px}
+.login-features{display:grid;gap:13px;margin-top:34px;color:#eaf1ff;font-size:14px}
+.login-form-area{padding:clamp(28px,5vw,58px);display:flex;flex-direction:column;justify-content:center}.login-form-heading h2{font-size:28px;margin:4px 0 8px}.login-form-heading p{margin-top:0}.login-form-area .portal-status{display:none}.login-form-area #portal-auth{display:block!important}.login-form-area .portal-auth-form{display:grid;gap:17px;margin-top:26px}.login-form-area label{display:grid;gap:8px;font-weight:650}.login-form-area input{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--canvas);color:var(--ink);font:inherit}.login-form-area input:focus{outline:3px solid color-mix(in srgb,var(--focus) 22%,transparent);border-color:var(--focus)}.login-form-area .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.login-form-area button{min-height:46px;border-radius:12px}.login-form-area #portal-reset{border:0;background:transparent;color:var(--accent);padding:8px;min-height:36px}.login-form-area #portal-message{min-height:24px;font-size:13px}.portal-access.is-authenticated{display:none}
+#student-dashboard[hidden]{display:none!important}
+@media(max-width:720px){.login-screen{grid-template-columns:1fr;margin:18px 0 28px;border-radius:20px}.login-intro{padding:28px}.login-brand{margin-bottom:24px}.login-features{margin-top:22px}.login-form-area{padding:28px}}

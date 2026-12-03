@@ -18,6 +18,8 @@
   }
   function showAuth(user, role = "student") {
     currentUser = user || null;
+    $("student-dashboard").hidden = !user;
+    $("portal-access").classList.toggle("is-authenticated", !!user);
     $("portal-auth").hidden = !!user;
     $("portal-user").hidden = !user;
     $("portal-status").textContent = user ? "Մուտք գործած է" : "Միացված չէ";
@@ -111,7 +113,7 @@
   }
   async function init() {
     if (!configured || !window.supabase?.createClient) {
-      msg("Համակարգը դեռ կարգավորված չէ։ Բացիր SETUP_HY.md ֆայլը և լրացրու js/portal-config.js-ը։");
+      msg("Համակարգը դեռ կարգավորված չէ։ Բացիր SETUP_HY.md ֆայլը և լրացրու portal-config.js ֆայլը։");
       $("portal-status").textContent = "Կարգավորման կարիք կա";
       return;
     }
@@ -129,21 +131,21 @@
   }
   $("portal-auth-form").addEventListener("submit", async e => {
     e.preventDefault();
-    if (!client) return msg("Նախ կարգավորիր Supabase-ը։", true);
+    if (!client) return msg("Նախ կարգավորիր Supabase-ը՝ SETUP_HY.md ուղեցույցով։", true);
     const email = $("portal-email").value.trim();
     const password = $("portal-password").value;
     const { error } = await client.auth.signInWithPassword({ email, password });
     msg(error ? error.message : "Մուտքը հաջողվեց։");
   });
   $("portal-register").onclick = async () => {
-    if (!client) return msg("Նախ կարգավորիր Supabase-ը։", true);
+    if (!client) return msg("Նախ կարգավորիր Supabase-ը՝ SETUP_HY.md ուղեցույցով։", true);
     const email = $("portal-email").value.trim(), password = $("portal-password").value;
     if (!email || password.length < 8) return msg("Մուտքագրիր վավեր էլ․ փոստ և առնվազն 8 նիշանոց գաղտնաբառ։", true);
     const { error } = await client.auth.signUp({ email, password });
     msg(error ? error.message : "Գրանցման հարցումն ուղարկվեց։ Ստուգիր էլ․ փոստդ՝ հաստատման համար։");
   };
   $("portal-reset").onclick = async () => {
-    if (!client) return msg("Նախ կարգավորիր Supabase-ը։", true);
+    if (!client) return msg("Նախ կարգավորիր Supabase-ը՝ SETUP_HY.md ուղեցույցով։", true);
     const email = $("portal-email").value.trim();
     if (!email) return msg("Նախ լրացրու էլ․ փոստի դաշտը։", true);
     const { error } = await client.auth.resetPasswordForEmail(email, {

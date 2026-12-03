@@ -10,7 +10,7 @@
 ## 1. Ստեղծել Supabase նախագիծ
 1. Բացիր https://supabase.com/ և ստեղծիր նոր նախագիծ։
 2. Project Settings → API բաժնից պատճենիր Project URL-ը և Publishable key-ը (կամ legacy anon public key-ը)։
-3. Բացի՛ր `js/portal-config.js` և փոխարինիր երկու placeholder-ները քո տվյալներով։
+3. Բացի՛ր `portal-config.js` և փոխարինիր երկու placeholder-ները քո տվյալներով։
 4. Supabase → SQL Editor → New query, տեղադրիր `supabase/schema.sql`-ի ամբողջ բովանդակությունը և սեղմիր Run։
 
 Մի տեղադրիր `service_role` կամ Secret key-ը կայքի ֆայլերում։ Միայն public/anon key-ն է նախատեսված բրաուզերի համար։

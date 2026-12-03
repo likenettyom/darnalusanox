@@ -27,4 +27,4 @@ On 3 December 2026, ChatGPT (GPT-6) was used to compare the project package with
 
 
 ### Built-in Student Adviser
-The project includes an offline, data-based student adviser in `js/ai-assistant.js`. It does not require an API key. It analyzes locally stored grades, course results, assessment plans and tasks. It is intentionally described as a smart/offline adviser rather than a connected generative AI service; no student data is transmitted.
+The project includes an offline, data-based student adviser in `ai-assistant.js`. It does not require an API key. It analyzes locally stored grades, course results, assessment plans and tasks. It is intentionally described as a smart/offline adviser rather than a connected generative AI service; no student data is transmitted.
