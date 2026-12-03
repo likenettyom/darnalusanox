@@ -1,0 +1,299 @@
+<!doctype html><html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Élan 20</title>
+<meta name="theme-color" content="#10284e">
+<link rel="manifest" href="./app.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Élan">
+<link rel="stylesheet" href="./style.css">
+  <script defer src="./js/translations.js">
+</script>
+  <script defer src="./js/curriculum.js">
+</script>
+  <script defer src="./js/shared.js">
+</script>
+  <script defer src="./js/simple-average.js">
+</script>
+  <script defer src="./js/weighted-average.js">
+</script>
+  <script defer src="./js/exam-planner.js">
+</script>
+  <script defer src="./js/pass-status.js">
+</script>
+  <script defer src="./js/assessment-list.js">
+</script>
+  <script defer src="./js/assessment-picker.js">
+</script>
+  <script defer src="./js/grade-chart.js">
+</script>
+  <script defer src="./js/credit-gpa.js">
+</script>
+  <script defer src="./js/year-one-gpa.js">
+</script>
+  <script defer src="./js/weighted-gpa-core.js">
+</script>
+  <script defer src="./js/multi-year-gpa.js">
+</script>
+  <script defer src="./js/course-planner.js">
+</script>
+  <script defer src="./js/numeric-input.js">
+</script>
+  <script defer src="./js/page-navigation.js"></script>
+  <script defer src="./js/app.js">
+</script>
+  <script defer src="./js/offline.js">
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content" data-t="93">Անցնել բովանդակությանը</a>
+<header>
+<a class="brand" id="brand-home" href="#home" data-page-link="home" aria-label="Élan">
+  <img class="brand-icon" width="192" height="192" src="./icon-192.png" alt="">
+  <span class="brand-name" lang="fr">Élan</span>
+</a>
+<div class="controls"><details id="language" class="language-picker"><summary id="language-toggle"><span id="language-flag" class="flag" aria-hidden="true"></span><span id="language-code"></span></summary>
+<div class="language-options"><button type="button" id="lang-0" lang="en" aria-label="English" title="English"><span class="flag flag-en" aria-hidden="true"></span>ENG</button><button type="button" id="lang-1" lang="hy" aria-label="Հայերեն" title="Հայերեն"><span class="flag flag-hy" aria-hidden="true"></span>ARM</button><button type="button" id="lang-2" lang="ru" aria-label="Русский" title="Русский"><span class="flag flag-ru" aria-hidden="true"></span>RUS</button><button type="button" id="lang-3" lang="fr" aria-label="Français" title="Français"><span class="flag flag-fr" aria-hidden="true"></span>FRA</button>
+</div></details><button type="button" class="secondary" id="get-app" aria-controls="install-help"><span data-install-lang="hy">Տեղադրել</span><span data-install-lang="en">Install</span><span data-install-lang="ru">Установить</span><span data-install-lang="fr">Installer</span></button><button id="theme" class="secondary" aria-label="Theme">◐</button>
+</div>
+</header>
+<nav class="quick-nav app-navigation" id="quick-nav" aria-label="App navigation">
+  <a href="#home" data-page-link="home" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span><span data-t="144">Գլխավոր</span></a>
+  <a href="#gradebook" data-page-link="gradebook"><span class="nav-icon" aria-hidden="true">▤</span><span data-t="145">Գնահատականներ</span></a>
+  <a href="#planner" data-page-link="planner"><span class="nav-icon" aria-hidden="true">◎</span><span data-t="146">Քննության պլանավորում</span></a>
+  <a href="#tools" data-page-link="tools"><span class="nav-icon" aria-hidden="true">⚙</span><span data-t="147">Գործիքներ</span></a>
+</nav>
+<div id="install-help" hidden role="status">
+</div>
+<main id="main-content" tabindex="-1">
+<section id="home" class="app-page page-home" data-app-page="home" aria-labelledby="home-title">
+  <div class="home-hero">
+    <div class="home-copy">
+      <h1 id="home-title" tabindex="-1" lang="fr">Élan 20</h1>
+      <p class="home-intro" data-t="149">Գնահատականներ, միջիններ և նպատակներ</p>
+      <div class="home-actions">
+        <a class="primary-link" href="#gradebook" data-page-link="gradebook"><span data-t="167">Բացել գնահատականները</span><span aria-hidden="true">→</span></a>
+        <a class="text-link" href="#planner" data-page-link="planner" data-t="168">Հաշվել քննության միավորը</a>
+      </div>
+    </div>
+    <div class="home-illustration" aria-hidden="true">
+      <div class="home-orbit orbit-one"></div>
+      <div class="home-orbit orbit-two"></div>
+      <div class="home-orbit orbit-three"></div>
+      <span class="home-shape home-shape-blue"></span>
+      <span class="home-shape home-shape-red"></span>
+      <span class="home-shape home-shape-white"></span>
+      <span class="home-shape home-shape-outline"></span>
+      <div class="home-logo-lockup">
+        <div class="home-logo-card">
+          <span class="home-logo-mark"><span></span><span></span><span></span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="home-section-heading"><div><p class="eyebrow" data-t="150">Քո ամփոփ պատկերը</p><h2 data-t="151">Առաջընթացի վահանակ</h2><p class="muted" data-t="152">Թարմացվում է, երբ լրացնում ես առարկաներդ։</p></div></div>
+  <div class="dashboard-cards">
+    <article class="dashboard-card dashboard-card-primary"><span class="dashboard-card-icon" aria-hidden="true">◈</span><small data-t="153">Ընդհանուր կշռված միջին</small><strong id="home-overall-average">—</strong><span class="dashboard-card-foot">/ 20</span></article>
+    <article class="dashboard-card"><span class="dashboard-card-icon" aria-hidden="true">◫</span><small data-t="41">Կրեդիտներ</small><strong id="home-total-credits">0</strong><span class="dashboard-card-foot">ECTS</span></article>
+    <article class="dashboard-card"><span class="dashboard-card-icon" aria-hidden="true">▤</span><small data-t="154">Լրացված առարկաներ</small><strong id="home-subject-count">0</strong><span class="dashboard-card-foot" data-t="155">վավեր գրառում</span></article>
+    <article class="dashboard-card"><span class="dashboard-card-icon" aria-hidden="true">✓</span><small data-t="156">Անցողիկ առարկաներ</small><strong id="home-passed-count">0</strong><span class="dashboard-card-foot" data-t="157">10/20 կամ ավելի</span></article>
+  </div>
+  <div class="home-section-heading home-links-heading"><div><p class="eyebrow" data-t="158">Սկսիր այստեղից</p><h2 data-t="159">Ընտրիր ինչ ես ուզում անել</h2></div></div>
+  <div class="home-shortcuts">
+    <a class="shortcut-card" href="#gradebook" data-page-link="gradebook"><span class="shortcut-icon">▤</span><span><strong data-t="145">Գնահատականներ</strong><small data-t="160">Կուրսեր, բլոկներ, առարկաներ և ՄՈԳ</small></span><b aria-hidden="true">→</b></a>
+    <a class="shortcut-card" href="#planner" data-page-link="planner"><span class="shortcut-icon">◎</span><span><strong data-t="146">Քննության պլանավորում</strong><small data-t="161">Հաշվիր, թե ինչ միավոր է պետք եզրափակչից</small></span><b aria-hidden="true">→</b></a>
+    <a class="shortcut-card" href="#tools" data-page-link="tools"><span class="shortcut-icon">⚙</span><span><strong data-t="147">Գործիքներ</strong><small data-t="162">Միջիններ, կրեդիտներ և գրաֆիկներ</small></span><b aria-hidden="true">→</b></a>
+  </div>
+  <p class="home-disclaimer muted" data-t="30">Ոչ պաշտոնական ուսանողական գործիք․ արդյունքները գնահատողական են։</p>
+</section>
+<section id="gradebook" class="app-page" data-app-page="gradebook" aria-labelledby="gradebook-page-title" hidden>
+  <div class="page-heading"><div><p class="eyebrow" data-t="145">Գնահատականներ</p><h1 id="gradebook-page-title" tabindex="-1" data-t="163">Կուրսերի գնահատականներ</h1><p class="muted" data-t="164">Կառավարիր առարկաներդ և հետևիր՝ որ առարկաներն են փակված։</p></div><span class="page-heading-badge">10 / 20 <small data-t="165">անցողիկ շեմ</small></span></div>
+  <section id="year-one" class="panel year-one gradebook" aria-labelledby="gradebook-title" tabindex="-1">
+  <div class="section-head gradebook-heading">
+    <div>
+      <h2 id="gradebook-title" data-t="115"></h2>
+      <p class="muted" data-t="116"></p>
+    </div>
+    <div class="answer overall-answer" aria-live="polite">
+      <small data-t="117"></small>
+      <strong id="all-years-average">—</strong>
+      <span id="all-years-credit-total" class="muted"></span>
+      <span id="all-years-pass" class="gradebook-pass-indicator" hidden></span>
+    </div>
+  </div>
+  <div class="gradebook-faculty-control">
+    <label><span data-t="131"></span><select id="gradebook-faculty" aria-describedby="gradebook-catalog-help"></select></label>
+    <p id="gradebook-catalog-help" class="muted" data-t="141"></p>
+  </div>
+  <div id="course-tabs" class="course-tabs" role="tablist"></div>
+  <div id="gradebook-year-panel" role="tabpanel">
+  <div class="actions workbook-actions"><button type="button" id="workbook-view-toggle" class="secondary" hidden></button></div>
+  <section id="gradebook-workbook" class="year-one" aria-labelledby="year-title" hidden>
+    <div class="section-head year-head">
+      <div><h3 id="year-title" data-t="204"></h3><div id="year-switch" class="year-switch" role="group"></div></div>
+    </div>
+    <div id="year-semesters" class="year-semesters"></div>
+    <div class="answer workbook-total" aria-live="polite"><small data-t="51"></small><strong id="annual-gpa">—</strong></div>
+  </section>
+  <div id="gradebook-detailed">
+  <div class="gradebook-year-head">
+    <div>
+      <h3 id="selected-year-name"></h3>
+      <p class="muted" data-t="118"></p>
+    </div>
+    <div class="answer year-average-answer" aria-live="polite">
+      <small data-t="119"></small>
+      <strong id="selected-year-average">—</strong>
+      <span id="selected-year-credit-total" class="muted"></span>
+      <span id="selected-year-pass" class="gradebook-pass-indicator" hidden></span>
+    </div>
+  </div>
+  <div class="gradebook-actions">
+    <button type="button" id="add-gradebook-block" data-t="120"></button>
+  </div>
+  <div id="gradebook-blocks" class="gradebook-blocks"></div>
+  <p class="muted gradebook-footnote" data-t="121"></p>
+  <p class="muted gradebook-threshold" data-t="139"></p>
+  <p class="muted gradebook-catalog-note compensation-note" data-t="185"></p>
+  <p class="muted gradebook-catalog-note" data-t="142"></p>
+  <p class="muted gradebook-catalog-note" data-t="143"></p>
+  </div>
+  </div>
+</section>
+</section>
+<section id="planner" class="app-page" data-app-page="planner" aria-labelledby="planner-page-title" hidden>
+  <div class="page-heading"><div><p class="eyebrow" data-t="146">Քննության պլանավորում</p><h1 id="planner-page-title" tabindex="-1" data-t="166">Քննությունից անհրաժեշտ միավոր</h1><p class="muted" data-t="167">Մուտքագրիր ընթացիկ գնահատականներն ու կշիռները՝ անհրաժեշտ միավորը հաշվարկելու համար։</p></div></div>
+  <section id="course-planner" class="panel course-planner" aria-labelledby="planner-title">
+  <div class="planner-heading">
+    <div class="planner-title-group">
+      <p class="eyebrow" data-t="0"></p>
+      <h1 id="planner-title" data-t="60"></h1>
+      <p class="planner-intro" data-t="61"></p>
+    </div>
+    <a href="#gradebook" class="gpa-link" data-page-link="gradebook" data-t="115"></a>
+  </div>
+  <div class="planner-body">
+    <div class="fields planner-choice">
+      <label><span data-t="62"></span><select id="plan-semester"></select></label>
+      <label><span data-t="7"></span><select id="plan-subject"></select></label>
+    </div>
+    <div id="plan-content" class="planner-layout" hidden>
+      <div>
+        <form id="plan-form">
+          <div class="fields">
+            <label><span data-t="8"></span><input id="plan-grade" type="number" min="0" max="20" step="0.5" inputmode="decimal" required></label>
+            <label><span data-t="63"></span><select required id="plan-weight">
+              <option value="" data-t="73"></option>
+            </select></label>
+          </div>
+          <label><span data-t="67"></span><input id="plan-name" maxlength="100"></label>
+          <div class="actions"><button id="plan-submit" data-t="10"></button>
+          <button id="plan-cancel" type="button" class="secondary" data-t="28" hidden></button>
+</div>
+        </form>
+        <div id="plan-items" class="planner-items">
+</div>
+        <form id="plan-final-form" class="planner-exam" hidden>
+          <p class="muted" data-t="77"></p>
+          <label><span data-t="75"></span><input id="plan-final" type="number" min="0" max="20" step="0.5" inputmode="decimal" required></label>
+          <button class="secondary" data-t="76"></button>
+        </form>
+      </div>
+      <aside class="planner-summary" aria-live="polite">
+        <small id="plan-score-label" data-t="64"></small>
+        <strong id="plan-score">—</strong>
+        <div class="plan-progress" aria-hidden="true">
+<div id="plan-progress-fill">
+</div>
+</div>
+        <dl>
+            <div><dt data-t="199"></dt><dd id="plan-current">—</dd></div>
+<div><dt data-t="65"></dt><dd id="plan-total">0%</dd>
+</div>
+            <div><dt data-t="66"></dt><dd id="plan-remaining">100%</dd>
+</div></dl>
+        <div id="plan-next-target" class="planner-next-target" hidden>
+          <small data-t="201"></small>
+          <strong id="plan-next-grade">—</strong>
+          <p id="plan-next-note" class="muted"></p>
+        </div>
+        <p id="plan-saved" class="muted"></p>
+        <button type="button" id="plan-apply" data-t="69" hidden></button>
+      </aside>
+    </div>
+    <p id="plan-message" role="status" class="muted" hidden></p>
+  </div>
+</section>
+</section>
+<section id="tools" class="app-page" data-app-page="tools" aria-labelledby="tools-page-title" hidden>
+  <div class="page-heading"><div><p class="eyebrow" data-t="147">Գործիքներ</p><h1 id="tools-page-title" tabindex="-1" data-t="168">Լրացուցիչ հաշվիչներ</h1><p class="muted" data-t="169">Օգտագործիր առանձին գործիքները՝ առանց հիմնական վահանակը ծանրաբեռնելու։</p></div></div>
+  <section class="other-tools" id="other-tools" aria-labelledby="other-tools-title"><h2 id="other-tools-title" data-t="71"></h2>
+<section class="metrics" id="dashboard">
+<article><small data-t="3"></small><strong id="avg">—</strong><span>/ 20</span>
+</article>
+<article><small data-t="4"></small><strong id="weighted">—</strong><span>/ 20</span>
+</article>
+<article><small data-t="5"></small><strong id="count">0</strong>
+</article>
+</section>
+<div class="layout">
+<div class="stack">
+<section class="panel"><h2 data-t="6"></h2>
+<form id="form">
+<div class="fields"><label><span data-t="62"></span><select id="assessment-semester" required></select></label><label><span data-t="7"></span><select id="name" required></select></label>
+</div>
+<div class="fields"><label><span data-t="8"></span><input id="value" type="number" min="0" max="20" step="any" required></label><label><span data-t="9"></span><input id="coef" type="number" min="0.1" max="100" step="any" value="1" required></label>
+</div>
+<div class="actions"><button id="submit" type="submit" data-t="10"></button><button type="button" id="cancel" class="secondary" data-t="28" hidden></button>
+</div><p id="form-note" class="muted" role="alert" hidden></p>
+</form>
+</section>
+<section class="panel">
+<div class="section-head"><h2 data-t="11"></h2><button id="export" class="secondary" data-t="29"></button>
+</div>
+<div id="list">
+</div>
+</section>
+</div>
+<div class="stack">
+<section class="panel"><h2 data-t="15"></h2>
+<div class="fields"><label><span data-t="16"></span><select id="weight" required></select></label><label><span data-t="17"></span><input id="target" type="number" min="0" max="20" step="0.5" inputmode="decimal" value="10" required></label>
+</div><button type="button" id="aim" class="secondary" data-t="36"></button>
+<div class="answer" aria-live="polite"><small data-t="18"></small><strong id="required">—</strong><p id="exam-note"></p><p id="exam-best"></p>
+</div>
+</section>
+<section class="panel"><h2 data-t="20"></h2><label><span data-t="19"></span><input id="threshold" type="number" min="0" max="20" step="any" value="10" required></label><p id="status" class="status" aria-live="polite">—</p>
+</section>
+<section class="panel" aria-labelledby="gpa-title">
+  <h2 id="gpa-title" data-t="38"></h2>
+  <form id="course-form">
+    <div class="fields">
+      <label><span data-t="62"></span><select id="course-period" required></select></label>
+      <label><span data-t="7"></span><select id="course-name" required></select></label>
+      <label><span data-t="8"></span><input id="course-grade" type="number" required min="0" max="20" step="any"></label>
+      <label><span data-t="41"></span><input id="course-credits" type="number" required min=".01" max="100" step="any"></label>
+    </div>
+    <div class="actions">
+      <button id="course-submit" type="submit" data-t="42"></button>
+      <button id="course-cancel" type="button" class="secondary" data-t="28" hidden></button>
+    </div>
+    <p id="course-note" class="muted" role="alert" hidden></p>
+  </form>
+  <div class="answer" aria-live="polite"><small data-t="46"></small><strong id="gpa">—</strong>
+</div>
+  <label style="margin-top:14px"><span data-t="44"></span><select id="course-filter"></select></label>
+  <div id="course-list">
+</div>
+</section>
+<section class="panel"><h2 data-t="26"></h2>
+<div id="chart">
+</div>
+</section>
+</div>
+</div>
+</section>
+</section>
+</main>
+<footer><b>Albert · Vahan · Aren · Sargis · Artem</b><p data-t="30"></p><small data-t="34"></small>
+</footer>
+</body></html>
